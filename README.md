@@ -7,14 +7,6 @@ A Nintendo 64 emulator designed for running in pure JavaScript pre-ECMAScript 20
 - [Nintendo64 emulator](https://lrusso.github.io/Nintendo64/Nintendo64.htm)
 - [Demo booting a sample game](https://lrusso.github.io/Nintendo64/Nintendo64.htm?demo)
 
-## Screenshots:
-
-![alt screenshot1](https://lrusso.github.io/Nintendo64/SCREENSHOT1.jpg)
-
-![alt screenshot2](https://lrusso.github.io/Nintendo64/SCREENSHOT2.jpg)
-
-![alt screenshot3](https://lrusso.github.io/Nintendo64/SCREENSHOT3.jpg)
-
 ## How to use it:
 
 Examples of loading local and online files can be found [here](https://github.com/lrusso/Nintendo64/blob/main/Nintendo64.htm#L129-L167) and [here](https://github.com/lrusso/Nintendo64/blob/main/Nintendo64.htm#L195-L228).
